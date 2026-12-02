@@ -1,0 +1,2 @@
+ibm-vpc
+ibm-cloud-sdk-core
